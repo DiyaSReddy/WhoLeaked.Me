@@ -1,0 +1,5 @@
+{
+  "name": "WhoLeaked.me?",
+  "description": "An interactive web application that detects and helps users protect against data breaches and privacy exposure. It features a breach scanner, a privacy dashboard with visualizations, an AI assistant, and tools for data removal and password safety.",
+  "requestFramePermissions": []
+}
